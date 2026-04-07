@@ -1,0 +1,204 @@
+body{
+    background-image: url("https://img.freepik.com/free-photo/brown-watercolor-leaf-background-aesthetic-autumn-season_53876-143134.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+/*nav bar*/
+#logo{
+height: 50px;
+width:100%; 
+background-color:#023047;
+border:1px double black;
+position: sticky;
+color:red;
+}
+
+#my{
+    background-color: #023047;
+    font-size: 25px;
+    font-family:Copperplate, Papyrus, fantasy; 
+    position: absolute;
+    margin-left: 50px;
+    margin-top: 10px;
+}
+
+.fa-bus{
+    color:red;
+   position: relative;
+   left: 40px;
+   top:10px;
+   font-size:30px;
+
+}
+/*links*/
+.items{
+   position: relative;
+   /* justify-content: end; */
+    padding-left: 10px; 
+    margin: 20px;
+    text-decoration: none;
+    background-color: #023047;
+    color: white;
+}
+.items:hover{
+    text-decoration: underline;
+    color:brown;
+}
+
+
+#links{
+    margin-left:1350px;
+    justify-content: space-evenly;
+    margin-top: -15px;
+    font-size: larger;
+    text-decoration: none;
+    color: black;
+    background-color: #023047;
+}
+
+/*body*/
+.contact{
+    height:800px;
+    width:800px;
+    border: 1px solid black;
+   margin-left: 350px;
+    background:transparent;
+}
+
+h1{
+    font-size: 40px;
+    margin-left: 300px;
+    text-decoration: underline ;
+    color: #003049;
+}
+
+p{
+    font-size: 25px;
+    margin-left: 150px;
+    color: white;
+}
+.contact p{ color: black;}
+
+/*input taken */
+.booking{
+        width:400px;
+          height:590px;
+        border: 1px solid black;
+        margin-left: 200px;  
+         margin-top: 8px;
+         background-color: #caf0f8;  
+}
+
+h4{
+    margin-left:60px ;
+    margin-top: 30px;
+    font-size: 20px;
+    position: relative;
+    bottom:20px;
+    color: #003566;
+    text-decoration: underline;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    
+
+}
+
+input{
+    margin-left: 100px;
+    position: relative;
+    bottom:30px;
+    width: 250px;
+    height: 30px;
+    font-weight: bolder;
+    font-size: 15px;
+    border-radius: 8px;
+}
+
+textarea{
+     position: relative;
+    bottom:30px;
+    left: 90px;
+     width: 260px;
+    height: 70px;
+    font-size:15px ;
+     font-weight:bolder;
+      border-radius: 8px;
+}
+
+
+select{
+    margin-left: 95px;
+     position: relative;
+    bottom:30px;
+    width: 260px;
+     height: 40px;
+     font-size:15px ;
+     font-weight: bolder;
+      border-radius: 8px;
+}
+
+button{
+
+    margin-left: 80px;
+    margin-top: 30px;
+    height: 40px;
+    width:250px;
+    background-color: #48cae4;
+    border-radius: 5px;
+}
+/*live chat */
+footer{
+    background: #343434;
+    padding-top: 50px;
+    margin-top: 20px;
+}
+.container{
+    
+    width:1200px;
+    height:280px;
+    margin:auto;
+    display:flex;
+    justify-content:center;
+}
+.footer-content{
+    width:33.3%;
+}
+.footer-content h4{
+    font-size: 20px;
+    margin-bottom: 15px;
+    text-align: center;
+    color:orange;
+}
+.footer-content p{
+  width:190px;
+  margin:auto;
+  padding:7px;
+
+}
+.footer-content ul{
+    text-align: center;
+}
+
+.bottle-bar{
+    text-align: center;
+    padding: 10px 0;
+    margin-top: 50px;
+}
+.bottom-bar p{
+    color:white;
+    margin-top:200px;
+    font-size:20px;
+    padding: 7px;
+    position:relative;
+    right: 400px;
+}
+
+.head h2{
+    margin-left: 250px;
+    color:#f18930;
+    text-decoration: underline;
+    font-size: 20px;
+}
+.head p{
+    margin-left: 200px;
+}
+

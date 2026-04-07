@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Mani Travels</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="services.css">
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+   
+ 
+</head>
+<body>
+     <div id="logo">
+        <i class="fa-solid fa-bus"></i>
+        <a id="my">Ticket Trek</a>
+        <div id="links">
+        <a  class="items"href="Bus.html">Home</a>
+        </div>
+    </div>
+
+  <main class="search">
+    <h2 class="mb-4">Find Buses</h2>
+
+    <div class="location">
+      <div class="row align-items-end controls gx-3">
+        <div class="col-4">
+          <label for="fromCity">From:</label>
+          <select id="fromCity" class="form-select"></select>
+        </div>
+        <div class="col-4">
+          <label for="toCity">To:</label>
+          <select id="toCity" class="form-select"></select>
+        </div>
+
+        <div class="col-4 d-flex gap-2 align-items-center">
+          <div style="width:55%;">
+            <label for="journeyDate">Date of Journey</label>
+            <input id="journeyDate" type="date" class="form-control">
+          </div>
+          
+          <div class="d-flex flex-column gap-2" style="width:45%">
+            <div class="d-flex gap-2">
+              <button id="todayBtn" class="btn btn-outline-secondary btn-outline">Today</button>
+              <button id="tomorrowBtn" class="btn btn-outline-secondary btn-outline">Tomorrow</button>
+            </div>
+            <button id="searchBtn" class="btn btn-book w-100">Search</button>
+          </div>
+          <select id="acFilter">
+              <option value="all">All Types</option>
+              <option value="AC">AC</option>
+              <option value="Non-AC">Non-AC</option>
+</select>
+
+        </div>
+      </div>
+    </div>
+
+    <div id="infoBar" class="badge-info-bar" style="display:none;"></div>
+
+    <div id="results"></div>
+    <div class="modal fade" id="bookModal_${b.name.replace(/\s+/g,'')}" tabindex="-1">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title">Confirm Booking</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <p><strong>Bus:</strong> ${b.name}</p>
+          <p><strong>Type:</strong> ${b.type}</p>
+          <p><strong>Departure:</strong> ${b.dep}</p>
+          <p><strong>Arrival:</strong> ${b.arr}</p>
+          <p><strong>Price:</strong> ${b.price} per seat</p>
+        </div>
+        <div class="modal-footer">
+          <button class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button>
+          <button class="btn-book">Proceed</button>
+        </div>
+      </div>
+    </div>
+  </div>
+`;
+  </main>
+
+  <script src="services1.js"></script>
+</body>
+</html>
